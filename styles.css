@@ -1,0 +1,28 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #152b34;
+  background: #eef4f4;
+}
+
+body { margin: 0; }
+main { max-width: 42rem; margin: 3rem auto; padding: 0 1rem; }
+header { margin-bottom: 1.5rem; }
+h1, h2, h3 { margin: 0; }
+nav, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+section { background: white; border: 1px solid #c9d8db; border-radius: 1rem; padding: 1.5rem; }
+form { display: grid; gap: .55rem; margin-top: 1rem; }
+label { font-weight: 600; }
+input, select, textarea, button { font: inherit; padding: .6rem .8rem; border: 1px solid #748e95; border-radius: .45rem; }
+input, select, textarea { margin-bottom: .5rem; background: white; color: inherit; }
+textarea { resize: vertical; }
+button { cursor: pointer; color: #0c4b55; background: white; font-weight: 650; }
+.primary, button[aria-pressed="true"] { background: #0c4b55; color: white; }
+.primary { justify-self: start; }
+article { padding: 1rem 0; border-top: 1px solid #c9d8db; overflow-wrap: anywhere; }
+article p { margin: .5rem 0; }
+.message { white-space: pre-wrap; }
+.badge { padding: .3rem .6rem; border-radius: 1rem; background: #e3f1ee; font-weight: 650; }
+.due { background: #ffebbe; color: #613d00; }
+#owner-alert:not(:empty) { background: #e3f1ee; padding: .75rem; border-radius: .45rem; margin: 1rem 0; }
+#error { color: #8b2424; }
+#form-status:empty, #error:empty { margin: 0; }

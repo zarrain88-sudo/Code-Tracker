@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote Request Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Quote Request Tracker</h1>
+      <p>HVAC demo · Use fake information only.</p>
+      <nav aria-label="Views">
+        <button type="button" aria-pressed="true" data-view="customer">Customer View</button>
+        <button type="button" aria-pressed="false" data-view="owner">Owner View</button>
+      </nav>
+    </header>
+    <section id="customer" aria-labelledby="customer-title">
+      <h2 id="customer-title">Request an HVAC quote</h2>
+      <form>
+        <label for="name">Name</label>
+        <input id="name" name="name" required maxlength="100">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required maxlength="254">
+        <label for="service">Service needed</label>
+        <select id="service" name="service" required>
+          <option value="">Select a service</option>
+          <option>AC repair</option>
+          <option>Heating repair</option>
+          <option>System replacement</option>
+          <option>Seasonal maintenance</option>
+          <option>Other HVAC service</option>
+        </select>
+        <label for="message">Short message</label>
+        <textarea id="message" name="message" required rows="4" maxlength="500"></textarea>
+        <button class="primary" type="submit">Submit quote request</button>
+      </form>
+      <p id="form-status" role="status"></p>
+    </section>
+    <section id="owner" aria-labelledby="owner-title" hidden>
+      <h2 id="owner-title">Owner View</h2>
+      <div id="owner-alert" role="alert"></div>
+      <p id="empty">No quote requests yet.</p>
+      <div id="requests"></div>
+    </section>
+    <p id="error" role="alert"></p>
+  </main>
+  <template id="request-template">
+    <article>
+      <h3></h3>
+      <p class="contact"></p>
+      <p class="message"></p>
+      <div class="actions">
+        <span class="badge request-status"></span>
+        <span class="badge due" hidden>Follow-up Due</span>
+        <button type="button">Mark Contacted</button>
+      </div>
+    </article>
+  </template>
+</body>
+</html>

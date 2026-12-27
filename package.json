@@ -1,0 +1,12 @@
+{
+  "name": "quote-request-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node serve.cjs",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
+  }
+}
